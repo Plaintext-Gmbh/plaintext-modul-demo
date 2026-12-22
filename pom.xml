@@ -66,4 +66,16 @@
             <url>https://maven.plaintext.ch/releases</url>
         </repository>
     </distributionManagement>
+
+    <build>
+        <resources>
+            <resource><directory>src/main/resources</directory></resource>
+            <!-- arc42-Doku fuer die Modulverwaltung (Karte 2882) -->
+            <resource>
+                <directory>${project.basedir}/docs</directory>
+                <targetPath>META-INF/plaintext-doku/${project.artifactId}</targetPath>
+                <includes><include>*.md</include><include>*.svg</include></includes>
+            </resource>
+        </resources>
+    </build>
 </project>
