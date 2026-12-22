@@ -15,14 +15,16 @@
         <h:form id="fm">
             <input type="hidden" name="_csrf" value="#{_csrf.token}"/>
             <style>
-                .demo-intro { background: var(--surface-ground, #f8f9fa); border-radius: 8px; padding: 14px 18px; margin-bottom: 14px; line-height: 1.5; }
+                .demo-intro { background: var(--pt-flaeche-leise); border-radius: var(--pt-radius); padding: 14px 18px; margin-bottom: 14px; line-height: 1.5; }
                 .demo-intro ul { margin: 6px 0 0 0; padding-left: 20px; }
-                .demo-status { padding: 2px 8px; border-radius: 10px; font-size: 12px; background: #e5e7eb; }
-                .demo-status-AVAILABLE { background: #dcfce7; } .demo-status-LOW_STOCK { background: #fef9c3; }
-                .demo-status-DISCONTINUED { background: #fee2e2; } .demo-status-ORDERED { background: #dbeafe; }
+                /* Karte 3049: die Tabelle scrollt in sich, nicht die ganze Seite */
+                .demo-bereich { min-width: 0; box-sizing: border-box; }
+                .demo-bereich .ui-datatable-tablewrapper { overflow-x: auto; }
             </style>
 
-            <p:fieldset legend="#{i18n.t('Konfigurierbare Tabelle')} &#8211; #{i18n.t('Mandat')}: #{demoTableBackingBean.mandat}" style="margin-bottom: 20px;">
+            <pt:seitenkopf titel="#{i18n.t('Konfigurierbare Tabelle')}" untertitel="#{i18n.t('Mandat')}: #{demoTableBackingBean.mandat}"/>
+
+            <p:fieldset legend="#{i18n.t('Konfigurierbare Tabelle')}" styleClass="demo-bereich">
                 <div class="demo-intro">
                     <strong>#{i18n.t('Diese Tabelle zeigt den Baustein pt:tableSettings von plaintext-root.')}</strong>
                     #{i18n.t('Alles, was Sie einstellen, wird je Benutzer und Mandat gespeichert und gilt auch nach dem Neuladen.')}
@@ -105,7 +107,7 @@
                     </p:column>
                     <p:column headerText="#{demoTableBackingBean.anzeige.columnLabel('status')}" sortBy="#{m.status}" filterBy="#{m.status}" filterMatchMode="contains"
                               style="#{demoTableBackingBean.anzeige.widthStyle('status')}" rendered="#{demoTableBackingBean.anzeige.isVisible('status')}">
-                        <span class="demo-status demo-status-#{m.status}">#{demoTableBackingBean.statusText(m.status)}</span>
+                        <pt:chip text="#{demoTableBackingBean.statusText(m.status)}" art="#{m.status == 'AVAILABLE' ? 'ok' : (m.status == 'LOW_STOCK' ? 'warnung' : (m.status == 'DISCONTINUED' ? 'fehler' : 'info'))}"/>
                     </p:column>
                     <p:column headerText="#{demoTableBackingBean.anzeige.columnLabel('active')}" sortBy="#{m.active}" filterBy="#{m.active}" filterMatchMode="contains"
                               style="#{demoTableBackingBean.anzeige.widthStyle('active')}" rendered="#{demoTableBackingBean.anzeige.isVisible('active')}">
