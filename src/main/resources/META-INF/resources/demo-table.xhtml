@@ -38,7 +38,7 @@
 
                 <pt:tableSettings anzeige="#{demoTableBackingBean.anzeige}" tabelle=":fm:tbl"/>
 
-                <p:dataTable id="tbl" var="m" value="#{demoTableBackingBean.products}" widgetVar="tblDemo"
+                <p:dataTable id="tbl" reflow="true" var="m" value="#{demoTableBackingBean.products}" widgetVar="tblDemo"
                              filteredValue="#{demoTableBackingBean.filteredProducts}"
                              selectionMode="single" selection="#{demoTableBackingBean.selected}" rowKey="#{m.id}"
                              emptyMessage="#{i18n.t('Keine Eintraege vorhanden')}"

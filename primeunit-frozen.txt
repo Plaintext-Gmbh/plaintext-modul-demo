@@ -28,7 +28,6 @@
 0 sri-crossorigin *
 0 sri-hash *
 0 tabelle-mobil *
-1 tabelle-mobil src/main/resources/META-INF/resources/demo-table.xhtml
 0 tag-erbt-attribut *
 0 tag-reservierter-name *
 0 taglib-attribut *
