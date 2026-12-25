@@ -14,7 +14,9 @@ Artikelnummer;en;SKU
 Produktname;en;Product name
 Kategorie;en;Category
 Lieferant;en;Supplier
-Lager;en;Warehouse
+Lagerort;en;Warehouse
+Lagerort;fr;Entrepôt
+Lagerort;it;Magazzino
 Menge;en;Quantity
 Einheit;en;Unit
 Preis;en;Price
@@ -26,9 +28,11 @@ Status;en;Status
 Aktiv;en;Active
 Lanciert;en;Released
 Letzte Lieferung;en;Last delivery
-Verantwortlich;en;Owner
+Verantwortlich;en;Responsible
 Bewertung;en;Rating
-Herkunft;en;Country
+Herkunftsland;en;Country of origin
+Herkunftsland;fr;Pays d'origine
+Herkunftsland;it;Paese d'origine
 EAN;en;EAN
 Bemerkung;en;Notes
 Verfuegbar;en;Available
@@ -64,8 +68,6 @@ Kategorie;fr;Catégorie
 Kategorie;it;Categoria
 Lieferant;fr;Fournisseur
 Lieferant;it;Fornitore
-Lager;fr;Entrepôt
-Lager;it;Magazzino
 Menge;fr;Quantité
 Menge;it;Quantità
 Einheit;fr;Unité
@@ -92,8 +94,6 @@ Verantwortlich;fr;Responsable
 Verantwortlich;it;Responsabile
 Bewertung;fr;Évaluation
 Bewertung;it;Valutazione
-Herkunft;fr;Origine
-Herkunft;it;Origine
 EAN;fr;EAN
 EAN;it;EAN
 Bemerkung;fr;Remarque

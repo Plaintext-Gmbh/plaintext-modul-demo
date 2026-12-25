@@ -30,7 +30,7 @@ public class DemoTableBackingBean implements Serializable {
             new TableColumn("name", "Produktname", 240, true, true),
             new TableColumn("category", "Kategorie", 140),
             new TableColumn("supplier", "Lieferant", 180),
-            new TableColumn("warehouse", "Lager", 120),
+            new TableColumn("warehouse", "Lagerort", 120),
             new TableColumn("quantity", "Menge", 90),
             new TableColumn("unit", "Einheit", 90),
             new TableColumn("price", "Preis", 110),
@@ -44,7 +44,7 @@ public class DemoTableBackingBean implements Serializable {
             new TableColumn("lastDelivery", "Letzte Lieferung", 140, false),
             new TableColumn("owner", "Verantwortlich", 160),
             new TableColumn("rating", "Bewertung", 100),
-            new TableColumn("country", "Herkunft", 120, false),
+            new TableColumn("country", "Herkunftsland", 120, false),
             new TableColumn("ean", "EAN", 140, false),
             new TableColumn("notes", "Bemerkung", 260, false));
 
